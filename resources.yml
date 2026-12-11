@@ -1,0 +1,129 @@
+schema_version: 1
+resources:
+  - id: searchtern
+    name: SearchTern
+    url: https://searchtern.net/jobs
+    type: job_search_engine
+    audience: early_career
+    review_status: unreviewed
+    best_for: Finding internships and new-grad openings.
+    career_ops_use: Find employers and confirm their careers pages before tracking.
+    notes: Open-source early-career tracker.
+    date_added: '2026-12-10'
+
+  - id: speedyapply-2027-swe
+    name: SpeedyApply 2027 SWE list
+    url: https://github.com/speedyapply/2027-SWE-College-Jobs/blob/main/NEW_GRAD_USA.md
+    type: curated_list
+    audience: early_career
+    review_status: needs_review
+    best_for: Finding U.S. new-grad software engineering openings.
+    career_ops_use: Extract employer names and follow their listings to official careers pages.
+    notes: Cohort-specific GitHub list. The maintainer has yet to try it.
+    date_added: '2026-12-10'
+
+  - id: hiringcafe
+    name: HiringCafe
+    url: https://hiringcafe.com/
+    type: job_search_engine
+    audience: general
+    review_status: needs_review
+    best_for: Searching across employers with title, location, and experience filters.
+    career_ops_use: Use relevant results to build a shortlist of employers to verify.
+    notes: The maintainer has yet to try it.
+    date_added: '2026-12-10'
+
+  - id: levels-fyi-jobs
+    name: Levels.fyi Jobs
+    url: https://www.levels.fyi/jobs
+    encountered_urls:
+      - 'https://www.levels.fyi/jobs?jobId=3kcdr831vav88'
+    type: job_search_engine
+    audience: general
+    review_status: unreviewed
+    best_for: Finding openings with compensation and level context.
+    career_ops_use: Follow leads to employer careers pages and use the jobs index for future searches.
+    notes: The encountered link selects a single posting and may expire.
+    date_added: '2026-12-10'
+
+  - id: jobright
+    name: Jobright
+    url: https://jobright.ai/
+    type: job_search_engine
+    audience: general
+    review_status: unreviewed
+    best_for: Finding openings through AI-assisted job matching.
+    career_ops_use: Use public listings or paste a shortlist from your account, then verify employer links.
+    notes: Personalized matches may require an account.
+    date_added: '2026-12-10'
+
+  - id: career-ops
+    name: career-ops
+    url: https://career-ops.org/
+    type: automation_tool
+    audience: general
+    review_status: verified
+    best_for: Scanning tracked employers and preparing applications for review.
+    career_ops_use: Maintain employer boards in tracked_companies in the active portals.yml.
+    notes: Personally verified and currently in use by the maintainer.
+    date_added: '2026-12-10'
+
+  - id: ashby
+    name: Ashby
+    url: https://www.ashbyhq.com/
+    type: ats_platform
+    audience: general
+    review_status: unreviewed
+    best_for: Identifying an employer's Ashby-hosted openings.
+    career_ops_use: Preview ATS discovery and confirm the resolved board belongs to the employer.
+    notes: Use the employer's whole board for ongoing tracking.
+    url_pattern: 'https://jobs.ashbyhq.com/{company_slug}'
+    date_added: '2026-12-10'
+
+  - id: greenhouse
+    name: Greenhouse
+    url: https://www.greenhouse.com/
+    type: ats_platform
+    audience: general
+    review_status: unreviewed
+    best_for: Identifying an employer's Greenhouse-hosted openings.
+    career_ops_use: Preview ATS discovery with the company name or verified board token.
+    notes: Some employers still use boards.greenhouse.io.
+    url_pattern: 'https://job-boards.greenhouse.io/{board_token}'
+    date_added: '2026-12-10'
+
+  - id: lever
+    name: Lever
+    url: https://www.lever.co/
+    type: ats_platform
+    audience: general
+    review_status: unreviewed
+    best_for: Identifying an employer's Lever-hosted openings.
+    career_ops_use: Preview ATS discovery and preserve the regional host when the employer uses one.
+    notes: Some employers use jobs.eu.lever.co.
+    url_pattern: 'https://jobs.lever.co/{company_slug}'
+    date_added: '2026-12-10'
+
+  - id: workday
+    name: Workday
+    url: https://www.workday.com/
+    type: ats_platform
+    audience: general
+    review_status: unreviewed
+    best_for: Identifying an employer's Workday external careers site.
+    career_ops_use: Use the exact employer-linked URL as the Workday discovery hint.
+    notes: Confirm the tenant, instance, and site from the employer's careers page.
+    url_pattern: 'https://{tenant}.{instance}.myworkdayjobs.com/{site}'
+    date_added: '2026-12-10'
+
+  - id: icims
+    name: iCIMS
+    url: https://www.icims.com/
+    type: ats_platform
+    audience: general
+    review_status: unreviewed
+    best_for: Identifying an employer's iCIMS-hosted careers portal.
+    career_ops_use: Take the tenant URL from the employer's careers site and check scanner support in your version.
+    notes: Hosted search URLs vary by employer. Use the verified board URL.
+    url_pattern: 'https://careers-{tenant}.icims.com/jobs/search?ss=1'
+    date_added: '2026-12-10'
